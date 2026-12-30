@@ -1,0 +1,191 @@
+* {
+    
+    font:arial;
+}
+
+body{
+    background-color: #2b2d42;
+    
+
+}
+
+.navbar{
+    background-color: #34344a;
+    display:flex;
+    height:70px;
+    border-radius:0px;
+    align-items:center;
+    justify-content: space-around;
+    margin:0px
+}
+
+.owner{
+    color:#f7ec59;
+    text-decoration: none;
+    
+
+}
+
+.contact{
+    color:#f7ec59;
+    text-decoration: none;
+}
+
+.duoprofile{
+    color:#f8f7f9;
+    font-size:40px;
+    text-decoration: none;
+    margin:0px;
+    
+    
+}
+
+.feedback{
+    color:#f7ec59;
+    text-decoration: none;
+}
+
+.help{
+    color:#f7ec59;
+    text-decoration: none;
+}
+
+.ownerbg{
+   transition: all ease-in ;
+}
+
+.ownerbg:hover{
+    border:1px solid #f7ec59
+}
+
+.contactbg{
+    transition: all ease-in ;
+}
+
+.contactbg:hover{
+    border:1px solid #f7ec59
+}
+
+.duoprofilebg{
+    background-color: #80475e;
+    height:50px;
+    width:250px;
+    display:flex;
+    align-self:center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.feedbackbg{
+    transition: all ease-in ;
+}
+
+.feedbackbg:hover{
+    border:1px solid #f7ec59
+}
+
+.helpbg{
+    transition: all ease-in ;
+}
+
+.helpbg:hover{
+    border:1px solid #f7ec59
+}
+
+
+
+
+
+
+
+
+.outer{
+    height:600px;
+    margin-top:20px;
+    border-radius:25px;
+    
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row;
+}
+
+.innerone{
+    height:350px;
+    width:350px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #34344a;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.innertwo{
+    height:350px;
+    width:350px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #34344a;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.rishi{
+    height:150px;
+    width:150px;
+    margin-bottom:20px;
+    background-image:url(RISHI.png);
+    background-size: cover;
+    border: 5px solid black;
+    border-radius: 50%;
+    transition: all ease-in ;
+}
+
+.rishi:hover{
+    height:160px;
+    width:160px
+}
+
+.banku{
+    height:150px;
+    width:150px;
+    margin-bottom:20px;
+    background-image:url(BANKU.jpg);
+    background-size: cover;
+    border: 5px solid black;
+    border-radius: 50%;
+    transition: all ease-in 
+}
+
+.banku:hover{
+    height:160px;
+    width:160px
+}
+
+.link{
+    font-size: 25px;
+    color: #f8f7f9;
+    text-decoration: none;
+    transition:all ease-in;
+    margin-bottom: 2px;
+}
+
+.link:hover{
+    text-decoration: underline;
+}
+
+.info{
+    margin-top: 0px;
+    text-align: center;
+    color:#f8f7f9
+}
+
+.footer{
+    text-align:center;
+}
+
+.click{
+    color:grey
+}
